@@ -20,6 +20,8 @@ from sklearn.base import BaseEstimator, ClassifierMixin
 from transformers import AutoModelForSequenceClassification, AutoTokenizer
 
 
+import utils.transport
+import utils.session
 BLOCKLIST: dict[str, list[re.Pattern[str]]] = {
     "direct_threat": [
         # capturing group over the threat verb — required by the spec
